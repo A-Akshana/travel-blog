@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Destinations - Akshana Anuka</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 850px;
+            margin: 50px auto;
+            background: #fff;
+            padding: 40px 30px 30px 30px;
+            border-radius: 18px;
+            box-shadow: 0 4px 24px #b0c4de55;
+        }
+        h1 {
+            text-align: center;
+            color: #2d5c88;
+            margin-bottom: 30px;
+            letter-spacing: 1px;
+        }
+        .destination {
+            margin-bottom: 48px;
+            background: #f7fbff;
+            border-radius: 12px;
+            box-shadow: 0 2px 10px #b0c4de33;
+            padding: 24px 20px 18px 20px;
+            transition: box-shadow 0.2s, transform 0.2s;
+        }
+        .destination:hover {
+            box-shadow: 0 6px 24px #3a7ca555;
+            transform: translateY(-4px) scale(1.01);
+        }
+        .destination img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 8px;
+            display: block;
+            margin-bottom: 14px;
+            box-shadow: 0 2px 8px #b0c4de88;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        h2 {
+            color: #3a7ca5;
+            margin-bottom: 8px;
+        }
+        p {
+            color: #444;
+            font-size: 1.08em;
+            line-height: 1.6;
+            margin-bottom: 12px;
+            text-align: center;
+        }
+        ul {
+            list-style: disc inside;
+            margin-left: 0;
+            padding-left: 0;
+            color: #2d5c88;
+            font-size: 1.05em;
+        }
+        ul li {
+            margin-bottom: 6px;
+            padding-left: 8px;
+        }
+        @media (max-width: 900px) {
+            .container {
+                padding: 18px 4vw 18px 4vw;
+            }
+        }
+        @media (max-width: 600px) {
+            .container {
+                padding: 8px 2vw 8px 2vw;
+            }
+            .destination {
+                padding: 12px 4vw 10px 4vw;
+            }
+            .destination img {
+                max-width: 98vw;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Favorite Destinations</h1>
+        <div class="destination">
+            <h2>Kyoto, Japan</h2>
+            <img src="kyoto.jpeg" alt="Kyoto">
+            <p>Kyoto is a city of timeless beauty, famous for its ancient temples, cherry blossoms, and traditional tea houses. Walking through its historic streets feels like stepping back in time.</p>
+            <ul>
+                <li>Visit Fushimi Inari Shrine</li>
+                <li>Experience a traditional tea ceremony</li>
+                <li>Stroll through Arashiyama Bamboo Grove</li>
+            </ul>
+        </div>
+        <div class="destination">
+            <h2>Rome, Italy</h2>
+            <img src="rome.jpeg" alt="Rome">
+            <p>Rome is a living museum, where every corner tells a story. From the Colosseum to the vibrant piazzas, the city is a feast for history lovers and foodies alike.</p>
+            <ul>
+                <li>Tour the Colosseum and Roman Forum</li>
+                <li>Enjoy authentic Italian gelato</li>
+                <li>Throw a coin in the Trevi Fountain</li>
+            </ul>
+        </div>
+        <div class="destination">
+            <h2>Bali, Indonesia</h2>
+            <img src="bali.jpeg" alt="Bali">
+            <p>Bali is a tropical paradise known for its lush rice terraces, vibrant culture, and stunning beaches. It's the perfect place to relax and reconnect with nature.</p>
+            <ul>
+                <li>Relax on Seminyak Beach</li>
+                <li>Explore Ubud's rice fields</li>
+                <li>Visit ancient temples</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
